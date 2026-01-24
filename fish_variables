@@ -1,0 +1,6 @@
+# This file contains fish universal variable definitions.
+# VERSION: 3.0
+SETUVAR --export --path IDF_TOOLS_PATH:/home/xeo/\x2ework/esp/required_idf_tools_path/
+SETUVAR --export PIPEWIRE_RUNTIME_DIR:/run/pipewire
+SETUVAR __fish_initialized:3800
+SETUVAR fish_key_bindings:fish_default_key_bindings
