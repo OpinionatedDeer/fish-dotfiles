@@ -1,4 +1,4 @@
-function notes --wraps='nvim notes' --description='alias notes = nvim notes'
-    nvim notes $argv
+function notes --wraps='nvim notes' --description='alias notes = nvim notes.md'
+    nvim notes.md $argv
 end
 
