@@ -1,2 +1,2 @@
-alias fm='nnn -P p -ae'
+alias fm='nnn -P p -aeHrR'
 

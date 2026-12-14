@@ -11,7 +11,7 @@ abbr -a nano nvim
 
 #Local Ai model?
 #Note to self I am using Zram as clutch here, it would not work without it.
-abbr -a runai "cd ~/llama.cpp/build/bin/ && ./llama-server \
+abbr -a runai "llama-server\
     --models-dir /home/xeo/models/Downloaded \
     --no-models-autoload \
     --jinja \

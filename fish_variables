@@ -2,5 +2,6 @@
 # VERSION: 3.0
 SETUVAR --export --path IDF_TOOLS_PATH:/home/xeo/\x2ework/esp/\x2erequired_idf_tools_path/
 SETUVAR --export PIPEWIRE_RUNTIME_DIR:/run/pipewire
+SETUVAR --export RISCV:/home/xeo/\x2ework/Abuse/toolchain
 SETUVAR __fish_initialized:4300
 SETUVAR --export fish_user_paths:/home/xeo/\x2elocal/bin\x1e/opt/cuda/bin\x1e/home/xeo/\x2ecargo/bin
